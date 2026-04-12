@@ -3,3 +3,4 @@ Ip address 1.1.1.1 255.255.255.255
 
 router bgp 100
 router-id 1.1.1.1
+network 1.1.1.1 mask 255.255.255.255
