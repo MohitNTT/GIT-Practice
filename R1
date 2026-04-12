@@ -1,2 +1,5 @@
 int lo1
 Ip address 1.1.1.1 255.255.255.255
+
+router bgp 100
+router-id 1.1.1.1
